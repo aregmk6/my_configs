@@ -75,7 +75,7 @@ startsase() {
 }
 
 stopsase() {
-    'systemctl stop perimeter81helper.service'
+    systemctl stop perimeter81helper.service
 }
 
 # Yazi (Official Zsh wrapper)
@@ -101,7 +101,7 @@ add_path "$(go env GOPATH)/bin"
 # Other Exports
 
 export TERMINAL="alacritty"
-export EDITOR="nvim"
+export EDITOR='nvim'
 export DOCKER_HOST="unix://$XDG_RUNTIME_DIR/docker.sock"
 
 # FZF default commands
